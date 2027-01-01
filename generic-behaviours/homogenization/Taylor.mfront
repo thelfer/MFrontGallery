@@ -55,7 +55,6 @@ f.setEntryName("FirstPhaseFraction");
 }
 
 @TangentOperator{
-if (smt){
+  static_cast<void>(smt);
 Dt = f * Dt1 + (1 - f) * Dt2;
-}
 }

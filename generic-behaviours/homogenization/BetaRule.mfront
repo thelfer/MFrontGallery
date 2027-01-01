@@ -155,9 +155,8 @@ sig += dSig;
 }
 
 @TangentOperator{
-if (smt){
+  static_cast<void>(smt);
   Stensor4 iJs;
   getPartialJacobianInvert(iJs);
   Dt=iJs;
-  }
 }

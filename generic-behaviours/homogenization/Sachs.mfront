@@ -94,8 +94,7 @@ sig = b1.sig;
 }
 
 @TangentOperator{
-if (smt){
+  static_cast<void>(smt);
   Dt = invert(f*iDt1+(1-f)*iDt2);
-  }
 }
 

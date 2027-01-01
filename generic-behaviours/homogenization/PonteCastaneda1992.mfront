@@ -83,7 +83,6 @@ sig = Chom*(eto+deto);
 
 
 @TangentOperator{
-if (smt){
+  static_cast<void>(smt);
 Dt=Chom;
-}
 }
